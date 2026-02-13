@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Для тебя ❤️</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="animation-variants.css">
+</head>
+<body class="theme-hearts">
+
+  <div class="video-bg">
+    <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7" alt="bg">
+  </div>
+  <div class="overlay"></div>
+
+  <!-- Падающие частицы -->
+  <div id="particles"></div>
+
+  <section class="hero">
+    <h1>С любовью к тебе</h1>
+    <p>Ты — моё самое красивое совпадение.</p>
+    <button class="lux-btn" onclick="scrollToSection('.slider-section')">Открыть воспоминания</button>
+  </section>
+
+  <section class="slider-section">
+    <div class="slider-frame">
+      <div class="slider" id="slider">
+        <div class="slide"><img src="assets/1.jpg" alt="photo 1"></div>
+        <div class="slide"><img src="assets/2.jpg" alt="photo 2"></div>
+        <div class="slide"><img src="assets/3.jpg" alt="photo 3"></div>
+        <div class="slide"><img src="assets/4.jpg" alt="photo 4"></div>
+        <div class="slide"><img src="assets/5.jpg" alt="photo 5"></div>
+      </div>
+
+      <button class="nav prev" onclick="changeSlide(-1)">❮</button>
+      <button class="nav next" onclick="changeSlide(1)">❯</button>
+    </div>
+
+    <div class="slider-controls">
+      <button class="lux-btn small" onclick="nextAnimation()">Сменить анимацию</button>
+      <button class="lux-btn small" onclick="nextMusic()">Сменить музыку</button>
+    </div>
+  </section>
+
+ <!-- Конверт -->
+<section class="envelope-section">
+  <div class="envelope" id="envelope" onclick="toggleLetter()">
+    <div class="flap"></div>
+    <div class="letter">
+      <div class="letter-paper">
+        <h2>Моё письмо тебе</h2>
+        <div class="letter-content">
+          <p>Знаешь… каждый раз, когда я смотрю на эти фотографии, сердце сжимается от нежности.</p>
+          <p>Спасибо, что ты есть. Спасибо за тепло, за взгляды, за моменты, когда весь мир исчезает и остаёмся только мы.</p>
+          <p>Я хочу, чтобы таких мгновений было бесконечно много.</p>
+          <p>Иногда я ловлю себя на мысли, что улыбаюсь просто потому, что вспоминаю твой смех, твои сообщения или как ты смотришь на меня, как мы проводим время вместе.</p>
+          <p>Ты делаешь обычные дни особенными, а сложные — терпимыми. С тобой я чувствую, что всё будет хорошо.</p>
+          <p>Давай сохраним это навсегда. Обещаю стараться каждый день быть достойной твоей улыбки.</p>
+          <p class="signature">Твоя Мышь ❤️<br>13 февраля 2026</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <audio id="bgMusic" loop>
+    <source id="musicSource" src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mp3">
+  </audio>
+
+  <button class="music-btn" onclick="toggleMusic()">♪</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
